@@ -8,8 +8,8 @@ PROSPERO: CRD4202612074
 
 ## Files
 
--  — Stata 17.0 () reproducibility script for the meta-analyses (SMD / AUC / OR lines, DerSimonian-Laird random-effects)
--  — extracted effect-size dataset (three sheets: SMD line, AUC line, OR line)
+- `stata_meta_analysis.do` — Stata 17.0 (`metan` package) reproducibility script for the meta-analyses (SMD / AUC / OR lines, DerSimonian-Laird random-effects)
+- `meta_analysis_dataset.xlsx` — extracted effect-size dataset (three sheets: SMD line, AUC line, OR line)
 
 ## Citation
 
